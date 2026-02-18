@@ -16,6 +16,15 @@ import { NetflixBooks } from "./components/NetflixBooks";
 
 import './App.css'
 import { ErrorNotFound } from './components/ErrorNotFound'
+import { Watch } from './components/Watch'
+import { Teams } from './components/Teams'
+import { TeamDetails } from './components/TeamDetails'
+import { Employee } from './components/Employee'
+import { Employeelist } from './components/Employeelist'
+import { Formdemo } from './components/form/Formdemo'
+import { Formdemo1 } from './components/form/Formdemo1'
+import { Apidemo2 } from './components/api/Apidemo2.jsx'
+import { Apidemo3 } from './components/api/Apidemo3.jsx'
 
 
 function App() {
@@ -31,7 +40,16 @@ function App() {
         <Route path="/netflixBooks" element={<NetflixBooks />}></Route>
         <Route path="/" element = {<HomeComponent/>}></Route>
         <Route path="/*" element= {<ErrorNotFound/>}></Route>
-       </Routes>
+        <Route path="/watch/:name" element={<Watch/>}></Route> 
+        <Route path="/Teams" element={<Teams/>}></Route>   
+         <Route path="/TeamDetails/:name" element={<TeamDetails/>}></Route> 
+         <Route path='/Employee' element={<Employee/>}></Route> 
+         <Route path='/Employeelist' element={<Employeelist/>}></Route>
+         <Route path="/Formdemo" element={<Formdemo/>}></Route>
+         <Route path="/Formdemo1" element={<Formdemo1/>}></Route>
+         <Route path="/Apidemo2" element={<Apidemo2/>}></Route>
+         <Route path='/Apidemo3' element={<Apidemo3/>}></Route>
+             </Routes>
 
       
       </div>

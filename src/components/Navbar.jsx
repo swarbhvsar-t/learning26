@@ -35,6 +35,41 @@ export const Navbar = () => {
             books
             </Link>
             </li>
+             <li class="nav-item">
+              <Link class="nav-link" to="/netflixMovies">
+                netflixMovies
+              </Link>
+              </li>
+               <li class="nav-item">
+              <Link class="nav-link" to="/Teams">
+                Teams
+              </Link>
+              </li>
+               <li class="nav-item">
+              <Link class="nav-link" to="/Employee">
+                Employee
+              </Link>
+              </li>
+                <li class="nav-item">
+              <Link class="nav-link" to="/Formdemo">
+                Formdemo
+              </Link>
+              </li>
+               <li class="nav-item">
+              <Link class="nav-link" to="/Formdemo1">
+                Formdemo1
+              </Link>
+              </li>
+              <li class="nav-item">
+              <Link class="nav-link" to="/Apidemo2">
+                Apidemo2
+              </Link>
+              </li>
+               <li class="nav-item">
+              <Link class="nav-link" to="/Apidemo3">
+              Apidemo3
+              </Link>
+              </li>
           </ul>
         </div>
       </nav>
